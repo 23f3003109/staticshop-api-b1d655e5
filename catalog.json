@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "email": "23f3003109@ds.study.iitm.ac.in",
+    "version": "b1d655e5"
+  },
+  "products": [
+    {
+      "id": "prod-b1d655e5-001",
+      "name": "Basic Item 1",
+      "category": "sports",
+      "price": 396.8,
+      "stock": 80,
+      "rating": 3.5
+    },
+    // ... (paste all 23 products here exactly as given)
+    {
+      "id": "prod-b1d655e5-023",
+      "name": "Pro Item 23",
+      "category": "books",
+      "price": 474,
+      "stock": 27,
+      "rating": 4.7
+    }
+  ],
+  "aggregations": {
+    "electronics": {
+      "count": 7,
+      "inventoryValue": 118596.00
+    }
+    // Add other categories if needed, but electronics is specified
+  }
+}
